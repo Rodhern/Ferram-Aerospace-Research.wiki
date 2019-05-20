@@ -47,19 +47,3 @@ The high speed subsonic regime is where we get the biggest surprise. The solid l
 ### Summary
 
 The original elevators neutral performance data is useful and reasonably accurate, and broadly speaking the conclusion that "my modifications are poor" is correct. One morale of the story though, is that the original cruise flight fuel efficiency estimates probably overrated the performance, particularly of the stock Dove at 'slower' speeds.
-
-
-<!--
-Now, how about the performance penalty for the Dove-L1 and Dove-L2 variations? If I shuffle the fuel around &mdash; say take out 40 units of fuel from each of the two rear fuel pods to get comparable configurations, then the Dove-L1 fuel consumption estimate for mach 1.25 12km cruise ends up around 55 Ns/m and the Dove-L2 fuel consumption estimate around 60 Ns/m. My modified variations (Dove-L1 and Dove-L2) are not efficient supersonic aircrafts. On the other hand both modified variations fare better at high subsonic cruise speed; possibly able to achieve fuel consumption as good as 45 Ns/m at mach 0.85 at 12km.
-
-
-*... to be continued ...*
-
-
-## Windows tabbing from the SPH
-
-TODO comment about export and Windows process tab from editor to Octave;
-
-I hope to add a few tips on how the export features can be used, but that will have to be a [new wiki page](https://github.com/Rodhern/Ferram-Aerospace-Research/wiki/Windows-Alt-Tab) at some point.
-
--->
