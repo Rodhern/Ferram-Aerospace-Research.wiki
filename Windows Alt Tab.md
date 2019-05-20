@@ -9,7 +9,7 @@ As usual I will make all examples Octave examples. Also in each example I will a
 *... <!-- todo --> insert image ...*
 
 
-### TODO Title first way
+### On the fly export (Stability Derivatives)
 
 The first (and oldest) of the four ways to export FAR analysis data is the button labelled "Export Stability Derivatives" on the 'Stability Derivatives' page. This will *append* a set of stability derivatives to the file named "sdexport.txt". The file is in Octave format, but it is a text file that can be read by humans as well.
 
@@ -25,7 +25,7 @@ The new iteration algorithm in [Rodhern's update 4](https://github.com/Rodhern/F
 Remember that you can reroot your craft, add probe cores, rotate away and do all kinds of other trickery in the SPH &mdash; you don't have to save your design when analysing and exporting FAR analysis data &mdash; then simply reload the craft when you are done playing around.
 
 
-### TODO Title second way
+### Looped calculations (Stability Derivatives)
 
 The second way is much like the first way, but used when one speed and altitude is not enough to evaluate the performance differences between two (or more) candidate designs.
 
@@ -36,7 +36,7 @@ Let me illustrate by way of an example. Say I want to compare wing incidence ang
 Notice how you can reconfigure the loop parameters without leaving the SPH; you task switch away, but you leave the editor running.
 
 
-### TODO Title third way
+### Graph export (Static Analysis)
 
 You probably do not notice the third export option unless you look for it. When you do a static analysis AoA or Mach sweep, the most recent graph data is saved to "AoASweepData.m" or "MachSweepData.m" respectively. Only the latest data is kept (the files are overwritten).
 
@@ -45,10 +45,10 @@ The exported values are in human readable M-file format. Once auto-exported you 
 *... <!-- todo --> insert script and images ...*
 
 
-### TODO Title fourth way
+### Table export (Static Analysis)
 
 The final (and newest) of the four ways to export FAR analysis data is the button labelled "Run Export Sweep" on the 'Static Analysis' page. This button lets you calculate Cl, Cd and Cm for a range of AoAs and Mach numbers. The results are stored as semicolon separated values in the file "StaticAnalysisSweepDataExport.txt". The file is overwritten every time the button is used.
 
-This export method is useful if you want to use a spread sheet or other such tool later on.
+This export method is useful if you want to use a spreadsheet or other such tool later on.
 
-*... <!-- todo --> insert graph and/or image of a spread sheet ...*
+*... <!-- todo --> insert graph and/or image of a spreadsheet ...*
