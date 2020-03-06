@@ -6,7 +6,7 @@ In [Rodhern's update 4](https://github.com/Rodhern/Ferram-Aerospace-Research/rel
 
 As usual I will make all examples Octave examples. Also in each example I will assume that we use ".../GameData/FerramAerospaceResearch/Plugins/PluginData/" as our working directory.
 
-*... <!-- todo Img00 --> insert image (Octave) ...*
+![Octave, set working directory](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img00a-OctaveDir.jpg)
 
 
 ### On the fly export (Stability Derivatives)
@@ -15,7 +15,7 @@ The first (and oldest) of the four ways to export FAR analysis data is the butto
 
 This export method is best used to compare the effects of different model modifications while designing in the SPH. It is not much different from using the "Calculate Stability Derivatives" button, but it saves you having to write the results on a paper note. It is a good idea to use the craft name to tell the design modifications apart; that way you can load the modifications later in the SPH (if you remember to save them), and you can easily identify the designs in the exported data (the craft name is saved along with the other exported data).
 
-*... <!-- todo Img01 --> insert example (Octave) ...*
+![Octave, load sdexport](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img01a-LoadSDExport.jpg)
 
 
 ### A word of caution
@@ -31,11 +31,11 @@ The second way is much like the first way, but used when one speed and altitude 
 
 Let me illustrate by way of an example. Say I want to compare wing incidence angle to optimise sea level cruise performance. An example configuration script might look like this; note that if you are happy with the default configuration, or the configuration change you did last, there is no reason to reconfigure.
 
-*... <!-- todo Img02a --> insert example (Octave) ...*
+![Octave, save sdexpcfg](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img02a-ConfigureSDExpCfg.jpg)
 
 Notice that you can reconfigure the loop parameters without leaving the SPH; you task switch away, but you leave the editor running. The new list of speeds and altitudes is effective immediately. Now all I have to do is run an export sweep for each aircraft configuration that I am interested in.
 
-*... <!-- todo Img02b --> insert image (SPH) ...*
+![SPH, export loop, stability derivatives](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img02b-RunLoopedCalculations.jpg)
 
 I ran an export sweep with wing incidence at zero and tweaked to one, two, three and four degrees respectively.
 
@@ -54,7 +54,7 @@ We have a strong expectation that the three mentioned speeds will be in particul
 
 In this script I find the drag force (in Newton) and the corresponding power requirement (in kW) and fuel consumption (in Ns/m). Then I list the best scenario for each.
 
-*... <!-- todo Img02c --> insert script (Octave) ...*
+![Octave, cruise performance](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img02c-CompareCruisePerformance.jpg)
 
 The best scenario for minimum power requirement is the 3 degree incidence variant at mach 0.26. It requires 500 kW (670 hp), but supposedly it is the best this thirteen tonne aircraft can do.
 
@@ -64,9 +64,9 @@ The best sea level cruise fuel efficiency is the 3 degree incidence variant at m
 
 My conclusion is that the best incidence is 2 degrees. I think it is probably a bit random that the 3 degree version 'wins' two of three "best" measurements. The following plot shows the similarity between the 2 degree and 3 degree variants.
 
-*... <!-- todo Img02d --> insert script (Octave) ...*
+![Drag graph (script)](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img02d-PlotDragScript.jpg)
 
-*... <!-- todo Img02e --> insert graph ...*
+![Drag graph (figure)](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img02e-DragGraph.jpg)
 
 I did briefly play with a two and a half degree variant, but it seemed quite similar to the 2 degree and 3 degree variants, and was not universally better than any of them.
 
@@ -86,9 +86,9 @@ You probably do not notice the third export option unless you look for it. When 
 
 The exported values are in human readable M-file format. Once auto-exported you can easily access the graph data. Say you simply want to plot the L/D curve yourself.
 
-*... <!-- todo Img03a --> insert script (Octave) ...*
+![Plot LD (script)](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img03a-PlotLDScript.jpg)
 
-*... <!-- todo Img03b --> insert graph ...*
+![Plot LD (figure)](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img03b-LDGraph.jpg)
 
 
 ### Table export (Static Analysis)
@@ -97,16 +97,16 @@ The final (and newest) of the four ways to export FAR analysis data is the butto
 
 This export method is useful if you want to use a spreadsheet or other such tool later on.
 
-*... <!-- todo Img04a --> insert image (SPH) ...*
+![SPH, export loop, static analysis (button)](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img04a-RunTableExport.jpg)
 
-*... <!-- todo Img04b --> insert image (SPH) ...*
+![SPH, export loop, static analysis (ok)](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img04b-TableExportOk.jpg)
 
 It was easy enough to import the values to my installed version of Open Office &mdash; once I Googled that you have to pick "Text CSV" in the open dialog.
 
-*... <!-- todo Img04c --> insert image (Open Office) ...*
+![Import as CSV](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img04c-ImportAsCSV.jpg)
 
-*... <!-- todo Img04d --> insert image (Open Office) ...*
+![Spreadsheet](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img04d-ImportedCSV.jpg)
 
 The range of AoAs and Mach numbers used are defined as two lists in the file "saexpcfg.txt". The configuration file is fairly straight forward to edit 'by hand'. An other option is to use a configuration script much like the one above used for "sdexpcfg.txt".
 
-*... <!-- todo Img04e --> insert script (Octave) ...*
+![Octave, save saexpcfg](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/WinAltTab-Img04e-ConfigureSAExpCfg.jpg)
