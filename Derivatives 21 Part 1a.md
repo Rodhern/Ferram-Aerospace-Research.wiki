@@ -11,7 +11,7 @@ Several possible aerodynamic behaviours might be reasonably expected as the airp
 
 ### _Mw_ stability
 
-We characterise a stability derivative as positive static stability if the initial resulting trend of the disturbance is in the direction we consider beneficial. If the trend is in the opposite direction it is characterised as negative static stability. If there is little or no trend we call it neutral static stability.
+We characterise a stability derivative as positive static stability if the initial resulting trend of the disturbance is in the direction we consider beneficial. If the trend is in the opposite direction it is characterised as negative static stability. If there is little or no trend we call it neutral static stability. Positive static stability is highlighted with a green font, and negative static stability is highlighted with a red font. The FAR analysis will not identify neutral static stability, and will instead simply use a green or red font based on the sign of the derivative, regardless of how close to zero the number is.
 
 -- **TODO** --
 
@@ -34,4 +34,17 @@ The final 'updraft derivative' to look at is _Xw_.
 
 -- **TODO** --
 
--- **TODO** Add examples of Xw manipulation --
+
+#### Original _Xw_ formula
+-- **TODO** --
+
+#### _Xw_ formula remark
+-- **TODO** --
+
+#### Altered _Xw_ formula
+-- **TODO** --
+
+
+### Deploy the brake fins
+
+-- **TODO** --

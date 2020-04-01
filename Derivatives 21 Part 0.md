@@ -14,3 +14,5 @@ We will discuss each category of derivative on its own page:
 <br>Sideways movement disturbance derivatives in [**-- TODO --** part 1(c)](https://github.com/Rodhern/Ferram-Aerospace-Research/wiki/Derivatives-21-Part-1c)
 <br>Rotation effect derivatives in [**-- TODO --** part 2](https://github.com/Rodhern/Ferram-Aerospace-Research/wiki/Derivatives-21-Part-2)
 <br>Pitch responsiveness derivatives in [**-- TODO --** part 3](https://github.com/Rodhern/Ferram-Aerospace-Research/wiki/Derivatives-21-Part-3)
+
+The static stability derivatives are also used to explore the dynamic stability of the airplane. It can be done from the 'Stability Deriv Simulation' page in the SPH or VAB, and it can be done from outside KSP as well. On [**-- TODO --** this page (Dynamic Stability Estimates)](https://github.com/Rodhern/Ferram-Aerospace-Research/wiki/Dynamic_Stability_Estimates) we see how to easily use exported static stability derivatives to explore cruise flight dynamic stability in Octave.
