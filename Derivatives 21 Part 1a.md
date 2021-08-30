@@ -6,7 +6,7 @@ To better understand what a static stability derivative may show, let us focus o
 
 Imagine our airplane cruising happily along in still air and then enter an area with rising air. Presumably the balance of the stable cruise flight (in the still air) is disturbed by the sudden change to the relative velocity of the airplane (relative to the surrounding air mass). As the airplane enters the rising air, from the airplane's perspective, it feels like the airplane is no longer in level flight, but now in a descent.
 
-Several possible aerodynamic behaviours might be reasonably expected as the airplane enters rising air. I think most of us will agree that it is reasonble to expect the updraft to somehow push the airplane upwards. Indeed that particular expectation is so reasonable that it is included in the FAR stability derivatives tool tip for _Zw_; the negative _Zw_ value means that, all else being equal, the vertical velocity will tend back towards zero. It is less obvious what happens to the forward speed of the airplane when the airplane enters rising air, and in fact it is possible to design airplanes with positive or negative _Xw_. Finally, what we really wanted to know is, when the airplane enters rising air, will its nose pitch up or down?
+Several possible aerodynamic behaviours might be reasonably expected as the airplane enters rising air. I think most of us will agree that it is reasonable to expect the updraft to somehow push the airplane upwards. Indeed, that particular expectation is so reasonable that it is included in the FAR stability derivatives tool tip for _Zw_; the negative _Zw_ value means that, all else being equal, the vertical velocity will tend back towards zero. It is less obvious what happens to the forward speed of the airplane when the airplane enters rising air, and in fact it is possible to design airplanes with positive or negative _Xw_. Finally, what we really wanted to know is, when the airplane enters rising air, will its nose pitch up or down?
 
 
 ### _Mw_ stability
@@ -47,4 +47,12 @@ The final 'updraft derivative' to look at is _Xw_.
 
 ### Deploy the brake fins
 
--- **TODO** --
+We do not have any particular reason to aim for a negative _Xw_, but if we want to see if we can create such a design just for the fun of it, then we should design it so that the increased drag portion exceeds the forward lift portion of the _Xw_-effect. The first thing that comes to mind, is that we need more drag to do that. Technically we want a great amount of 'increased drag' as a function of angle of attack, but in practical terms, in order to produce a big drag increase, we need a lot of drag to start with. One way to solve that problem is to install brake fins, like the curious but potent brake fins on this modified airplane.
+
+![Attached brake fins (flush)](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/2020-03-Stab21-Img03a-BrakesFinsFlush.jpg)
+
+When fully active, the brake fins will create a great amount of drag. The fully extended brake fins will at least quadruple the drag of the airplane, and in some landing-like configurations it is more like a ten fold increase in drag.
+
+![Attached brake fins active](http://www.act-consult.net/Rodhern/Games/KSP/Temp3/2020-03-Stab21-Img03b-BrakesFinsActive.jpg)
+
+With the brake fins in their travel setting the stability derivative _Xw_ for the modified airplane shows 0.083 (1 km, mach 0.3). With fully deployed brake fins _Xw_ shows -0.123. The airplane *is* easier to land with brake fins deployed, but I doubt that it is the _Xw_ sign change that makes the difference. Still, the point is that we *can* modify our airplane design to manipulate _Xw_ if we want.
